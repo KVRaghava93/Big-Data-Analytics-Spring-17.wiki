@@ -2,4 +2,4 @@ Program source code Rar file: https://github.com/KVRaghava93/Big-Data-Analytics-
 
 
 
-Documentation: https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/blob/master/Documentation/Big%20Data%20Analytics-Lab%201.pdf
+Documentation:https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/blob/master/Documentation/LabAssignment2-CS5542-Report.pdf
