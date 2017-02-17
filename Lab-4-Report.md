@@ -1,6 +1,9 @@
 ##Lab 4 Report
 
 The image classification program is run using decision tree algorithm instead of random forest algorithm. The data set used is the data set provided in the source code, since the other data set is not suitable/ giving no proper output. The decision tree algorithm is a classification algorithm, starting from top to bottom, the train examples are always at the root of the tree.In the decision tree algorithm, the partitioning is done using selected attributes. Here, for this lab tutorial, the data set is the default data set provided, the categories are:
+
+
+
 bibimap
 jiaozi
 oden
@@ -15,6 +18,8 @@ toast
 these are divided into 70% train and 30% test. The image classification program is run on this data set and the resulting output is the accuracy obtained by running the program: 0.22
 
 The program is also run on other data set(DataLab4) with 5 categories:
+
+
 airplane
 apples
 cats
