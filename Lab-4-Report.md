@@ -23,7 +23,11 @@ wolves
 
 the correct/desired output was not obtained, there was a problem with the images/ image format, so the original data set was used to get the output.
 
-##The Link for the Source Code:
+##The Link for the Screen shots:
+[https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/blob/master/Documentation/Lab4%20Screens.rar](https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/blob/master/Documentation/Lab4%20Screens.rar)
+
+##The Link for the documentation:
+[https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/blob/master/Documentation/CS5542%20Big%20Data%20Apps%20and%20Analytics-Lab4%20Report.pdf](https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/blob/master/Documentation/CS5542%20Big%20Data%20Apps%20and%20Analytics-Lab4%20Report.pdf)
 
 
 
