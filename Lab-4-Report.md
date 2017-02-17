@@ -5,14 +5,23 @@ The image classification program is run using decision tree algorithm instead of
 
 
 bibimap
+
 jiaozi
+
 oden
+
 omelet
+
 rice
+
 sausage
+
 spaghetti
+
 sushi
+
 tempura
+
 toast
 
 these are divided into 70% train and 30% test. The image classification program is run on this data set and the resulting output is the accuracy obtained by running the program: 0.22
@@ -21,9 +30,13 @@ The program is also run on other data set(DataLab4) with 5 categories:
 
 
 airplane
+
 apples
+
 cats
+
 eggs
+
 wolves
 
 the correct/desired output was not obtained, there was a problem with the images/ image format, so the original data set was used to get the output.
