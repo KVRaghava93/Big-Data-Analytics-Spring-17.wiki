@@ -5,7 +5,7 @@ Linear Regression using Tensor flow:
 [1]In statistics, linear regression is an approach for modeling the relationship between a scalar dependent variable y and one or more explanatory variables (or independent variables) denoted X. The case of one explanatory variable is called simple linear regression.
 
 Implementing Linear Regression through Tensor Flow:
-Housing data set from the UCI machine Learning Repository is used. For this lab assignment only 50 rows from the data set are used for training and another 50 rows are used for the test data and those 100 rows are taken from the first two columns of the data set.Here are the screen shots:
+Housing data set from the UCI machine Learning Repository is used. For this lab assignment only 50 rows from the data set are used for training and another 50 rows are used for the test data and those 100 rows are taken from the first two columns of the data set. The first column's first 50 rows are taken for train_X. The next 50 columns(51-100) are taken for Text_X. The second column's first 50 rows are taken for Train_Y. The next 50 columns(51-100) are taken for test_Y. May be the graph,results and the plot may not be appealing since most of the values from X are near to 0 and most of Y are either 0 or some extreme values.Since these values are contrasting, the plot happens to look a bit unusual. Here are the screen shots:
 
 ![](https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/blob/master/Documentation/Lab%207%20Screenshots/screen11.png)
 
