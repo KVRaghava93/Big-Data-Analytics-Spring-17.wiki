@@ -31,8 +31,18 @@ The Absolute mean square loss difference: 301.107
 
 The plots for the logistic model are:
 
-Train:
-![](https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/blob/master/Documentation/Lab%207%20Screenshots/plot1LR.png)
+Train:![](https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/blob/master/Documentation/Lab%207%20Screenshots/plot1LR.png)
 
-Test:
-![](https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/blob/master/Documentation/Lab%207%20Screenshots/plot2LR.png)
+Test:![](https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/blob/master/Documentation/Lab%207%20Screenshots/plot2LR.png)
+
+
+The Link for the Lab 7 Full Report:
+[https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/blob/master/Documentation/CS5542%20BigData%20Analytics-Lab%207%20Report.pdf](https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/blob/master/Documentation/CS5542%20BigData%20Analytics-Lab%207%20Report.pdf)
+
+The Link for the Source Code:
+[https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/blob/master/Source/Lab%207%20TensorFlow%20SourceCode.zip](https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/blob/master/Source/Lab%207%20TensorFlow%20SourceCode.zip)
+
+The file name is **tensorflowtest1.py**
+
+The Link for the Screenshots:
+[https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/tree/master/Documentation/Lab%207%20Screenshots](https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/tree/master/Documentation/Lab%207%20Screenshots)
