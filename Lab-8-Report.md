@@ -61,7 +61,7 @@ Here is the link for Source code:
 [https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/tree/master/Source](https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/tree/master/Source)
 
 Here is the link for Documentation:
-
+[https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/blob/master/Documentation/Lab%208%20Report-CS5542%20Big%20Data%20Analytics%20and%20Apps.pdf](https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/blob/master/Documentation/Lab%208%20Report-CS5542%20Big%20Data%20Analytics%20and%20Apps.pdf)
 
 Here is the link for Screen Shots:
 [https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/tree/master/Documentation/Lab%208%20Screens](https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/tree/master/Documentation/Lab%208%20Screens)
