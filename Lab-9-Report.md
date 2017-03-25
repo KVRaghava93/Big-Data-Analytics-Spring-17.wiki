@@ -24,7 +24,17 @@ Tensor board:
 
 ![](https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/blob/master/Documentation/lab9%20screens/distributions2.png)
 
+Link for the Source:
+[https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/tree/master/Source/tensor%20flow-Lab%209](https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/tree/master/Source/tensor%20flow-Lab%209)
 
+Link for the Documentation:
+[https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/blob/master/Documentation/CS5542%20Big%20Data%20Analytics%20and%20App-Lab%209.pdf](https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/blob/master/Documentation/CS5542%20Big%20Data%20Analytics%20and%20App-Lab%209.pdf)
+
+Link for the Screenshots:
+[https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/tree/master/Documentation/lab9%20screens](https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/tree/master/Documentation/lab9%20screens)
+
+Link for Reference:
+[https://github.com/gskielian/JPG-PNG-to-MNIST-NN-Format](https://github.com/gskielian/JPG-PNG-to-MNIST-NN-Format)
 
 
 
