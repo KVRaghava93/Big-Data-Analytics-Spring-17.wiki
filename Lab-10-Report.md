@@ -1,5 +1,5 @@
 ## RetrainInception
-This program/model is developed by google. The model for google inception is 
+This program/model is developed by google. The google inception module is: 
 ![https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/blob/master/Documentation/lab%2010%20screenshots/Capture.JPG](https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/blob/master/Documentation/lab%2010%20screenshots/Capture.JPG)
 
 For this program, for the lab purpose sports image data set is taken, around 700 images were taken for this program to generate bottlenecks and the output for the purpose of the other program. Here are the screenshots for the program and the data:
