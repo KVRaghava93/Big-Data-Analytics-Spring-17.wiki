@@ -36,3 +36,4 @@ Here is the link for screenshots:
 [https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/tree/master/Documentation/lab%2010%20screenshots](https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/tree/master/Documentation/lab%2010%20screenshots)
 
 Here is the link for the documentation:
+[https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/blob/master/Documentation/CS5542%20Big%20Data%20Analytics%20and%20App.pdf](https://github.com/KVRaghava93/Big-Data-Analytics-Spring-17/blob/master/Documentation/CS5542%20Big%20Data%20Analytics%20and%20App.pdf)
